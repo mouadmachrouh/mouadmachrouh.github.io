@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>🎬 My Watchlist</h1>
+
+  <!-- Stats -->
+  <div class="stats">
+    <span id="watched-count">Watched: 0</span>
+    <span id="to-watch-count">To Watch: 0</span>
+    <span id="episodes-count">Episodes: 0</span>
+    <span id="avg-rating">Avg Rating: 0</span>
+  </div>
+
+  <!-- Add series -->
+  <input id="series-name" placeholder="Type series name and press Enter">
+
+  <!-- Filters -->
+  <div class="filters">
+    <button data-filter-status="All">All</button>
+    <button data-filter-status="Watching">Watching</button>
+    <button data-filter-status="Completed">Completed</button>
+    <button data-filter-status="Plan">Plan to Watch</button>
+  </div>
+
+  <div class="filters">
+    <button data-filter-category="All">All</button>
+    <button data-filter-category="Series">Series</button>
+    <button data-filter-category="Anime">Anime</button>
+  </div>
+
+  <!-- Sorting -->
+  <div class="sort">
+    <select id="sort">
+      <option value="name">Name A→Z</option>
+      <option value="ratingHigh">Rating High→Low</option>
+      <option value="ratingLow">Rating Low→High</option>
+      <option value="episodes">Episodes Most</option>
+    </select>
+  </div>
+
+  <!-- List -->
+  <div id="list"></div>
+
+  <!-- Reset -->
+  <button id="reset">Clear All</button>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  font-family:"Segoe UI",sans-serif;
+  background:linear-gradient(135deg,#0f0f0f,#111);
+  display:flex; justify-content:center; align-items:center; min-height:100vh;
+  color:white;
+}
+.app {
+  width:95%; max-width:700px; background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px); border-radius:20px; padding:25px; box-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+h1 { text-align:center; margin-bottom:20px; text-shadow:0 0 10px #ff512f,0 0 20px #dd2476; }
+.stats { display:flex; justify-content:space-between; font-size:14px; opacity:0.8; margin-bottom:15px; flex-wrap:wrap; gap:5px; }
+#series-name { width:100%; padding:12px; border-radius:12px; border:none; outline:none; margin-bottom:15px; font-size:16px; background:rgba(255,255,255,0.1); color:white; box-shadow:0 0 5px #ff512f; transition:0.3s; }
+#series-name:focus { box-shadow:0 0 15px #ff512f,0 0 30px #dd2476; }
+.filters { display:flex; gap:8px; margin-bottom:15px; flex-wrap:wrap; }
+.filters button { flex:1; padding:8px; border:none; border-radius:12px; background:rgba(255,255,255,0.1); color:white; cursor:pointer; transition:0.3s; }
+.filters button:hover { background:rgba(255,255,255,0.2); transform:scale(1.05); }
+.sort { margin-bottom:15px; }
+#sort { width:100%; padding:8px; border-radius:12px; border:none; background:rgba(255,255,255,0.1); color:white; }
+#list { display:flex; flex-direction:column; gap:15px; margin-bottom:15px; }
+/* Cards */
+.item { display:flex; align-items:center; background:rgba(0,0,0,0.5); border-radius:12px; padding:10px; gap:15px; transition:0.3s; cursor:grab; }
+.item:hover { transform:scale(1.03); box-shadow:0 0 25px #ff512f,0 0 50px #dd2476; }
+.item img { width:60px; height:90px; object-fit:cover; border-radius:8px; flex-shrink:0; }
+.item .details { flex:1; display:flex; flex-direction:column; }
+.item span.title { font-weight:bold; margin-bottom:5px; }
+select { width:140px; padding:4px; border-radius:8px; border:none; background:rgba(255,255,255,0.1); color:white; }
+.delete { cursor:pointer; color:#ff5252; font-weight:bold; font-size:18px; transition:0.2s; }
+.delete:hover { color:red; transform:scale(1.2); }
+#reset { width:100%; padding:10px; border-radius:12px; border:none; background:#ff3d00; font-weight:bold; cursor:pointer; transition:0.3s; }
+#reset:hover { background:#ff5722; transform:scale(1.05); }
+@media(max-width:480px){ .stats { flex-direction:column; gap:5px; } .filters { flex-direction:column; } .item { flex-direction:column; align-items:flex-start; } .item img { width:100%; height:auto; } }
